@@ -4,12 +4,21 @@ Basic Excel operation:
 * Open Excel（打开Excel文档）-> openExcel %1(文件名)
 * Save Excel（保存Excel文档）-> And SaveExcel (需先打开文档) 
 
+Active Cell Operation:
+* Move Active Cell（移动活跃单元格）
+* Set Active Cell（设置活跃单元格）
+
 Row and Col operation:
-* Fetech Row（获取一行（所有列））
-* Fetech Column（获取一列（所有行））
-* Fetech Cell（获取单元格）
-* dismantle Column (拆分不同列)
-* Sum and merge Col (求和并合并不同列)
+* Fetch Row（获取一行（所有列））
+** 部分列和所有列？
+* Fetch Column（获取一列（所有行））
+** 部分行和所有行？
+* Fetch area
+** 部分区域和全部区域？
+** 以第一行为字段名？
+* Fetch Cell（获取单元格）
+* Insert Column (插入列)
+* Insert Row (插入行)
 
 List operation:
 * Remove Null(去除表格空值)
