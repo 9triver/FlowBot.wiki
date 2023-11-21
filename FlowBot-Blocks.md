@@ -25,3 +25,7 @@ Row and Col operation:
 * Insert Column (插入列)
 * Insert Row (插入行)
 * Set Cell (设置单元格的值)
+
+Statistic operation:
+* 数据比较
+* 数据计算
