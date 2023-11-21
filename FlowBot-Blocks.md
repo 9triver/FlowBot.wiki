@@ -1,9 +1,9 @@
-* FlowBot Blocks是面向FlowBot所支持的应用场景（例如Excel自动操作）在Blockly中的自定义[Block](https://developers.google.com/blockly/guides/create-custom-blocks/overview)。本项目中包括：
+FlowBot Blocks是面向FlowBot所支持的应用场景（例如Excel自动操作）在Blockly中的自定义[Block](https://developers.google.com/blockly/guides/create-custom-blocks/overview)。本项目中包括：
 
 Workbook operation:
-* Open Excel (打开Excel文档)-> openExcel %1 (文件名)
+* Open Workbook (打开Excel文档)-> openExcel %1 (文件名)
     * 新建和打开已有？
-* Save Excel (保存Excel文档)-> And SaveExcel (需先打开文档) 
+* Save Workbook (保存Excel文档)-> And SaveExcel (需先打开文档) 
     * 覆盖保存和另存为？
 
 Sheet operation:
@@ -11,7 +11,7 @@ Sheet operation:
 * Set Active Sheet
 * merge sheet (合并表)
 
-Row and Col operation:
+Row and Column and Cell operation:
 * Move Active Cell (移动活跃单元格)
 * Set Active Cell (设置活跃单元格)
 * Fetch Cell (获取单元格)
