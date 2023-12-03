@@ -1,11 +1,6 @@
 FlowBot Blocks是面向FlowBot所支持的应用场景（例如Excel自动操作）在Blockly中的自定义[Block](https://developers.google.com/blockly/guides/create-custom-blocks/overview)。本项目中包括：
 
 Workbook operation:
-* Open Workbook (打开Excel文档)-> openExcel %1 (文件名)
-    * 新建和打开已有？
-* Save Workbook (保存Excel文档)-> And SaveExcel (需先打开文FlowBot Blocks是面向FlowBot所支持的应用场景（例如Excel自动操作）在Blockly中的自定义[Block](https://developers.google.com/blockly/guides/create-custom-blocks/overview)。本项目中包括：
-
-Workbook operation:
 * Open Workbook {path} As {var} : 打开Excel文档
     * path: Excel 文档路径，为空表示新建文档
     * var: 表示文档的变量名
