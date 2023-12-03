@@ -48,9 +48,9 @@ FlowBot Blocks是面向FlowBot所支持的应用场景（例如Excel自动操作
 
     * workbook: Excel 文档变量名
 
-    * row_change: 行变化
+    * row_change: 行变化，默认为0
 
-    * column_change: 列变化
+    * column_change: 列变化，默认为0
 
     * ```
         {workbook}.move_active_cell(row_change={row_change}, column_change={column_change})
