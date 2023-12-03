@@ -137,7 +137,19 @@ FlowBot Blocks是面向FlowBot所支持的应用场景（例如Excel自动操作
 
 * Insert Row (插入行)
 
-* Set Cell (设置单元格的值)
+* {workbook} Set Cell {row} {column} {value} : 设置单元格的值
+
+    * workbook: Excel 文档变量名
+
+    * row: 行号，为空则采用当前获取行
+    * column: 列号，为空则采用当前活跃列
+    * value: 待写入的值
+
+    * ```
+        {workbook}.write_to_cells(row={row}, column={column}, value={value})
+        ```
+
+        
 
 **Statistic operation**
 
