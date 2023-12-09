@@ -13,7 +13,7 @@ FlowBot Blocks是面向FlowBot所支持的应用场景（例如Excel自动操作
         {var}.open_workbook('{path}')
         ```
 * {workbook} Save Workbook {path} : 保存 Excel 文档
-    
+  
     * workbook: Excel 文档变量名
     
     * path: 目标保存路径，为空表示在文档原位置覆盖保存
@@ -149,9 +149,93 @@ FlowBot Blocks是面向FlowBot所支持的应用场景（例如Excel自动操作
         {workbook}.write_to_cells(row={row}, column={column}, value={value})
         ```
 
+
+
+
+**Variable operation**
+
+- Set {var} to {exp} : 赋值操作
+
+    - var:  表示待赋值变量的变量名 
+
+    - exp: 表示值的表达式，可以包含简单运算
+
+    - ```
+        {var} = {exp}
+        ```
+
         
 
-**Statistic operation**
+**Control block**
 
-* 数据比较
-* 数据计算
+- if {condition} : 分支控制块 if
+
+    - condition: 条件块，详见 Condition block 部分
+
+    - ```
+        if {condition}:
+        ```
+
+    - 块内缩进+1
+
+- else if {condition} : 分支控制块 else if
+
+    - condition: 条件块，详见 Condition block 部分
+
+    - ```
+        elif {condition}:
+        ```
+
+    - 块内缩进+1
+
+- else : 分支控制块 else
+
+    - ```
+        else:
+        ```
+
+    - 块内缩进+1
+
+- for {var} from {start} to {end} : 循环控制块，带int型循环变量，前闭后闭，start <= end
+
+    - var: 循环变量
+
+    - start: var 最小值
+
+    - end: var 最大值
+
+    - ```
+        for {var} in range({start}, {end} + 1):
+        ```
+
+    - 块内缩进+1
+
+- for each {var} in {iterable_var} : 循环控制块，for each 循环，针对可迭代容器
+
+    - var: 表示容器中每个元素的变量名
+
+    - iterable_var: 表示一个可迭代容器
+
+    - ```
+        for {var} in {iterable_var}:
+        ```
+
+    - 块内缩进+1
+
+
+
+Condition block: 
+
+- {value_type} {exp1} {comparation} {exp2} : 比较条件块
+
+    - value_type: 表达式数据类型，三种可选项为 int float str
+
+    - exp1, exp2: 参与比较的两个变表达式
+
+    - comparation: 比较运算符，五种可选项为 < <= == >= >
+
+    - ```
+        {value_type}({exp1}) {comparation} {value_type}({exp2})
+        ```
+
+        
