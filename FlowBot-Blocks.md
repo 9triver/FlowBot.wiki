@@ -230,7 +230,7 @@ Condition block:
 
     - value_type: 表达式数据类型，三种可选项为 int float str
 
-    - exp1, exp2: 参与比较的两个变表达式
+    - exp1, exp2: 参与比较的两个表达式
 
     - comparation: 比较运算符，五种可选项为 < <= == >= >
 
