@@ -3,7 +3,7 @@ FlowBot Blocks是面向FlowBot所支持的应用场景（例如Excel自动操作
 **Workbook operation**
 
 * Open Workbook {path} As {var} : 打开Excel文档
-    * path: Excel 文档路径，为空表示新建文档
+    * path: Excel 文档路径
     
     * var: 表示文档的变量名
     
@@ -12,6 +12,17 @@ FlowBot Blocks是面向FlowBot所支持的应用场景（例如Excel自动操作
         {var}.open_application(visible=True)
         {var}.open_workbook('{path}')
         ```
+    
+* Add Workbook As {var} : 新建Excel文档
+
+    * var: 表示文档的变量名
+
+    * ```
+        {var} = ExcelApplication()
+        {var}.open_application(visible=True)
+        {var}.add_new_workbook()
+        ```
+
 * {workbook} Save Workbook {path} : 保存 Excel 文档
   
     * workbook: Excel 文档变量名
