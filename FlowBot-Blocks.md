@@ -34,11 +34,19 @@ FlowBot Blocks是面向FlowBot所支持的应用场景（例如Excel自动操作
 
     * name: 新建的表名
 
+    * ```
+        {workbook}.add_new_sheet('{name}')
+        ```
+
 * {workbook} Set Active Sheet {name} : 改变活跃中的表
 
     * workbook: Excel 文档变量名
 
     * name: 将要设为活跃的表名
+
+    * ```
+        {workbook}.set_active_worksheet('{name}')
+        ```
 
 * merge sheet (合并表)
 
@@ -247,7 +255,7 @@ FlowBot Blocks是面向FlowBot所支持的应用场景（例如Excel自动操作
 
 
 
-Condition block: 
+**Condition block**
 
 - {value_type} {exp1} {comparation} {exp2} : 比较条件块
 
@@ -259,6 +267,30 @@ Condition block:
 
     - ```
         {value_type}({exp1}) {comparation} {value_type}({exp2})
+        ```
+
+- and {condition1} {condition2} ... : 与条件块
+
+    - condition1, condition2 ... : 若干条件块
+
+    - ```
+        ({condition1} and {condition2} and ... and {condition_last})
+        ```
+
+- or {condition1} {condition2} ... : 或条件块
+
+    - condition1, condition2 ... : 若干条件块
+
+    - ```
+        ({condition1} or {condition2} or ... or {condition_last})
+        ```
+
+- not {condition} : 非条件块
+
+    - condition: 条件块
+
+    - ```
+        (not {condition})
         ```
 
         
