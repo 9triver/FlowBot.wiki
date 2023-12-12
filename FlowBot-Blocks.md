@@ -80,6 +80,7 @@ FlowBot Blocks是面向FlowBot所支持的应用场景（例如Excel自动操作
 
     * ```
         {var} = {workbook}.read_from_cells(row={row}, column={column})
+        {var} = str({var}) if {var} is not None else None
         ```
 
 * {workbook} Fetch Row {row} {column_from} {column_to} As {var} :  获取一行
@@ -98,7 +99,7 @@ FlowBot Blocks是面向FlowBot所支持的应用场景（例如Excel自动操作
         {var} = {workbook}.read_row(row={row}, column_from={column_from}, column_to={column_to})
         ```
 
-* {workbook} Fetch Column {column} {row_from} {row_to} As {var} :  获取一列
+* {workbook} Fetch Column {column} {row_from} {row_to} {header_row} As {var} :  获取一列
     * workbook: Excel 文档变量名
 
     * column: 列号，为空则采用当前活跃列
@@ -107,13 +108,15 @@ FlowBot Blocks是面向FlowBot所支持的应用场景（例如Excel自动操作
 
     * row_to: 终点行号，为空则读取到空值为止
 
+    * header_row: header 行号，为空表示不需要 header
+
     * var: 表示获取结果的变量名
-
+    
     * ```
-        {var} = {workbook}.read_column(column={column}, row_from={row_from}, row_to={row_to})
+        {var} = {workbook}.read_column(column={column}, row_from={row_from}, row_to={row_to}, header_row={header_row})
         ```
-
-* {workbook} Fetch area {row_from} {row_to} {column_from} {column_to} {header} As {var} : 获取一个区域
+    
+* {workbook} Fetch area {row_from} {row_to} {column_from} {column_to} {with_header} As {var} : 获取一个区域
 
     * workbook: Excel 文档变量名
 
@@ -125,28 +128,32 @@ FlowBot Blocks是面向FlowBot所支持的应用场景（例如Excel自动操作
 
     * column_to: 终点列号
 
-    * header: 是否将第一行作为列名
+    * with_header: 是否将第一行作为列名
 
     * var: 表示获取结果的变量名
 
     * ```
-        {var} = {workbook}.read_area(row_from={row_from}, row_to={row_to}, column_from={column_from}, column_to={column_to}, header={header})
+        {var} = {workbook}.read_area(row_from={row_from}, row_to={row_to}, column_from={column_from}, column_to={column_to}, with_header={with_header})
         ```
 
 * Insert Column (插入列)
 
 * Insert Row (插入行)
 
-* {workbook} Set Cell {row} {column} {value} : 设置单元格的值
+* {workbook} Set Cell {row} {column} {value} {header_row}: 设置单元格的值
 
     * workbook: Excel 文档变量名
 
     * row: 行号，为空则采用当前获取行
+    
     * column: 列号，为空则采用当前活跃列
-    * value: 待写入的值
 
+    * value: 待写入的值
+    
+    * header_row: header 行号，为空表示不需要 header
+    
     * ```
-        {workbook}.write_to_cells(row={row}, column={column}, value={value})
+        {workbook}.write_to_cells(row={row}, column={column}, value={value}, number_format='@')
         ```
 
 
