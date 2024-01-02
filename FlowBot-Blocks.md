@@ -191,8 +191,49 @@ FlowBot Blocks是面向FlowBot所支持的应用场景（例如Excel自动操作
         {workbook}.write_to_cells(row={row}, column={column}, value={value}, number_format='@')
         ```
 
+**Workbook Dictionary operation**
 
+- Make workbook dictionary {var}: 生成一个workbook集合
 
+    - var: 生成的workbook集合变量名
+
+    - ```
+        {var} = WorkbookDict()
+        ```
+
+- {workbook_dict} set headers {headers} {header_row}: 设置workbook集合的表头，设置后将会按照对应表头插入内容
+
+    - workbook_dict: workbook集合
+
+    - headers: 设置的表头
+
+    - header_row: headers所在行号
+
+    - ```
+        {workbook_dict}.set_headers(headers={headers}, header_row={header_row})
+        ```
+
+- {workbook_dict} add row {name} {row_content}: 向一个workbook新增一行
+
+    - workbook_dict: workbook集合
+
+    - name: 需要新增一行的workbook名
+
+    - row_content: 新增内容
+
+    - ```
+        {workbook_dict}.add_row(name={name}, row_content={row_content})
+        ```
+
+- {workbook_dict} generate workbook files {path}: 生成excel文件
+
+    - workbook_dict: workbook集合
+
+    - path: 生成目录，默认为 './'
+
+    - ```
+        {workbook_dict}.generate_workbook_files(path={path})
+        ```
 
 **Variable operation**
 
